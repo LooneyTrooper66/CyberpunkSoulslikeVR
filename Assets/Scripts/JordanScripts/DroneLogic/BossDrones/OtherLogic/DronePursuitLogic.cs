@@ -58,7 +58,7 @@ public class DronePursuitLogic : MonoBehaviour
         dirToMove = new Vector3(dirToMove.x, 0, dirToMove.z);
         dirToMove = transform.position - dirToMove.normalized;
         transform.position = Vector3.MoveTowards(transform.position, dirToMove, moveSpeed * Time.deltaTime);
-        Debug.DrawRay(transform.position, dirToMove, Color.yellow);
+        //Debug.DrawRay(transform.position, dirToMove, Color.yellow);
     }
     Vector3 DetectBoss()
     {
@@ -70,7 +70,7 @@ public class DronePursuitLogic : MonoBehaviour
         {
             hitSomething = true;
             dirToBoss = bossTransform.position - transform.position;
-            Debug.DrawRay(transform.position, dirToBoss, Color.purple, 5);
+            //Debug.DrawRay(transform.position, dirToBoss, Color.purple, 5);
             return dirToBoss;
         }
         else return dirToBoss;

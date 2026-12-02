@@ -62,7 +62,7 @@ public class DronePursuitLogic : MonoBehaviour
     }
     Vector3 DetectBoss()
     {
-        // if the closest enemy in this drones area gets within the avoid radius, this will return the directional vector to that enemy
+        // if the boss gets within the avoid radius, this will return the directional vector to the boss
         float distToBoss = Vector3.Distance(transform.position, bossTransform.position);
         Vector3 dirToBoss = Vector3.zero;
 
@@ -77,7 +77,7 @@ public class DronePursuitLogic : MonoBehaviour
     }
     Vector3 DetectOtherEnemies()
     {
-        // if the closest enemy in this drones area gets within the avoid radius, this will return the directional vector to that enemy
+        // if the closest enemy gets within the avoid radius, this will return the directional vector to that enemy
         Vector3 dirToEnemy = Vector3.zero;
 
         // catch null error
@@ -110,17 +110,4 @@ public class DronePursuitLogic : MonoBehaviour
         Quaternion goalRotation = Quaternion.LookRotation(player.position - transform.position);
         transform.rotation = Quaternion.Lerp(transform.rotation, goalRotation, Time.deltaTime * turnSpeed);
     }
-
-
-    /*private void OnDrawGizmos()
-    {
-        Gizmos.color = Color.red;
-        for (int i = 0; i < numOfRaycasts; i++)
-        {
-            Quaternion rot = Quaternion.Euler(transform.rotation.x, 0, transform.rotation.z);
-            Quaternion rotMod = Quaternion.AngleAxis(i / ((float)numOfRaycasts - 1) * rayAngle, Vector3.up);
-            Vector3 dir = rot * rotMod * Vector3.forward;
-            Gizmos.DrawRay(transform.position, dir * avoidRadius);
-        }
-    }*/
 }

@@ -8,7 +8,7 @@ public class BossIdleState : BossState
     float timeBeforeCanAttackAgain;
     float gunStateCooldown = 6;
     float tileStateCooldown = 10;
-    float droneStateCooldown = 24;
+    float droneStateCooldown = 2;
     float gunTimer;
     float tileTimer;
     float droneTimer;

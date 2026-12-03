@@ -5025,3 +5025,7 @@ MonoBehaviour:
   missileSpeed: 0.15
   maxLerpTime: 6.5
   ps: {fileID: 5401741558276586492}
+  mags:
+  - {fileID: 4902764530084098052, guid: 98a5ce09bba2bca4e9adcbe57725b515, type: 3}
+  - {fileID: 5511704388766892070, guid: 9cb608fc088a3e04c9859f2b2cce5cef, type: 3}
+  - {fileID: 478675429323329279, guid: 52110e358c6aa684191ccabc9f5cd1a4, type: 3}

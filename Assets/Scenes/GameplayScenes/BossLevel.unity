@@ -304,7 +304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &49403458
@@ -580,7 +580,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &66165646
@@ -708,7 +708,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &93681326
@@ -797,6 +797,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -809,6 +813,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -816,7 +824,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -928,6 +936,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -940,6 +952,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -947,7 +963,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -1098,7 +1114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &179246426
@@ -1316,7 +1332,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &236759531
@@ -1477,7 +1493,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &261900038
@@ -1605,7 +1621,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &274424652
@@ -1698,7 +1714,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &307383718
@@ -1748,7 +1764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &307383721
@@ -1841,7 +1857,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &327213455
@@ -1891,7 +1907,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &327213458
@@ -1980,6 +1996,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -1992,6 +2012,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -1999,7 +2023,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -2206,7 +2230,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &386874202
@@ -2422,7 +2446,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &393721605
@@ -2550,7 +2574,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &432236506
@@ -2678,7 +2702,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &444926862
@@ -2767,6 +2791,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -2779,6 +2807,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -2786,7 +2818,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -2937,7 +2969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &458888237
@@ -3144,7 +3176,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &479661910
@@ -3357,7 +3389,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &534043107
@@ -3485,7 +3517,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &559679559
@@ -3808,7 +3840,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &686330444
@@ -3823,7 +3855,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &687481983
@@ -4087,7 +4119,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &739796365
@@ -4347,7 +4379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &842695982
@@ -4475,7 +4507,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &864932130
@@ -4603,7 +4635,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &903092679
@@ -4731,7 +4763,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &923985922
@@ -5028,7 +5060,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1010998992
@@ -5156,7 +5188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1015456928
@@ -5322,7 +5354,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1043477372
@@ -5471,7 +5503,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1075088078
@@ -5560,6 +5592,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -5572,6 +5608,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -5579,7 +5619,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -5956,7 +5996,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1288167804
@@ -6084,7 +6124,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1291364925
@@ -6269,7 +6309,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1301143451
@@ -6511,7 +6551,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1344216638
@@ -6604,7 +6644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &1407385661
@@ -6619,7 +6659,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &1414071896
@@ -6669,7 +6709,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1414071899
@@ -6818,7 +6858,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1435595386
@@ -7003,7 +7043,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1515776546
@@ -7092,6 +7132,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1893255566}
     m_Modifications:
+    - target: {fileID: 512638987189101172, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 948806219448044696, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: m_Camera
       value: 
@@ -7104,6 +7148,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2296580739696430984, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1625131813}
     - target: {fileID: 4190342781076002771, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: playerCam
       value: 
@@ -7111,7 +7159,7 @@ PrefabInstance:
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1625131815}
+      objectReference: {fileID: 1625131812}
     - target: {fileID: 5494791618175851728, guid: 7f68c7a5fd30cf14bbd3ff9971fcdb39, type: 3}
       propertyPath: thisHeight
       value: 47.84068
@@ -7262,7 +7310,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1518680345
@@ -7451,7 +7499,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1564863504
@@ -7579,7 +7627,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1566671574
@@ -7707,7 +7755,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1597691365
@@ -7821,6 +7869,90 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1625131817}
+    - target: {fileID: 1744162870494390764, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870494390764, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870574122992, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870574122992, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870574122992, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 41.87
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870574122992, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870574122992, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870832004615, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870832004615, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870832004615, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 35.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870832004615, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162870832004615, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871147142546, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871147142546, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871216245369, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871216245369, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871216245369, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 32.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871216245369, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871216245369, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871421723749, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1744162871421723749, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2243020122175513880, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -7904,6 +8036,90 @@ PrefabInstance:
     - target: {fileID: 2243020123108092049, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 41.87
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440455665757, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440455665757, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440606358472, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440606358472, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440606358472, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 35.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440606358472, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440606358472, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440949608468, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671440949608468, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441493952213, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441493952213, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441715553600, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441715553600, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441715553600, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 57.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441715553600, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 42.510002
+      objectReference: {fileID: 0}
+    - target: {fileID: 4526671441715553600, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
       objectReference: {fileID: 0}
     - target: {fileID: 4750419573833148750, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_AnchorMax.y
@@ -8085,14 +8301,19 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1625131827}
   m_SourcePrefab: {fileID: 100100000, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+--- !u!4 &1625131812 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 570893567211687671, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1625131811}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1625131813 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6309208045637782126, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1625131811}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1625131814 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-  m_PrefabInstance: {fileID: 1625131811}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1625131815 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 757849266716570846, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
   m_PrefabInstance: {fileID: 1625131811}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1625131816 stripped
@@ -8135,7 +8356,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &1706200361
@@ -8185,7 +8406,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1706200364
@@ -8471,7 +8692,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1719026621
@@ -8564,7 +8785,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1729296651
@@ -8635,7 +8856,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1760127494
@@ -8763,7 +8984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1762808081
@@ -8990,7 +9211,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1792442239
@@ -9104,7 +9325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &1845232886
@@ -9293,7 +9514,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1848404374
@@ -9586,7 +9807,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &1903861525
@@ -9601,7 +9822,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &1903861526
@@ -9616,7 +9837,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &1903861527
@@ -9631,7 +9852,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &1910433693
@@ -9681,7 +9902,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1910433696
@@ -9809,7 +10030,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1925489522
@@ -10026,17 +10247,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LookAtPlayer
   playerModel: {fileID: 1625131833}
---- !u!114 &1951352893 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6801253797035327525, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-  m_PrefabInstance: {fileID: 1625131811}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e409150a7976558419009a3f1f3ac8e0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
 --- !u!1 &1954414047
 GameObject:
   m_ObjectHideFlags: 0
@@ -10084,7 +10294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &1954414050
@@ -10411,7 +10621,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &2015856675
@@ -10741,7 +10951,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &2124957519
@@ -10869,7 +11079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!65 &2125231223
@@ -11110,7 +11320,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!114 &2138148033
@@ -11125,7 +11335,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aab5529a78a5be4d8fca66044db490e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileLogic
-  playerHealth: {fileID: 1951352893}
+  playerHealth: {fileID: 0}
   damageDeals: 5
   playerOnTile: 0
 --- !u!1 &202202790544444037
@@ -13304,7 +13514,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ca1de2a911908b489315e95a7b4a009, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LookAtPlayer
-  playerModel: {fileID: 1625131815}
+  playerModel: {fileID: 1625131812}
 --- !u!1 &7713070211016558928
 GameObject:
   m_ObjectHideFlags: 0

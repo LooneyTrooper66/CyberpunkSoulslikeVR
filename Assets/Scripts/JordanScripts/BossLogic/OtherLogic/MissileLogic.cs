@@ -14,6 +14,7 @@ public class MissileLogic : MonoBehaviour
     Vector3 newStartPos;
     Vector3 newTargetPos;
     bool explodePlayed;
+    [SerializeField] GameObject[] mags;
 
 
 
@@ -52,6 +53,14 @@ public class MissileLogic : MonoBehaviour
     }
     void DeactivateThis()
     {
+        // chance to spawn random mag at impact point of missile
+        int randomMag = Random.Range(0, 5);
+        if (randomMag <= 2)
+        {
+            Vector3 spawnPos = transform.position + (Vector3.up * 1.5f);
+            Instantiate(mags[randomMag], spawnPos, Random.rotation);
+        }
+
         gameObject.SetActive(false);
         thisTileState.CheckAllMissilesUsed();
     }

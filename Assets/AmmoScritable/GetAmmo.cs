@@ -2,17 +2,15 @@ using UnityEngine;
 
 public class GetAmmo : MonoBehaviour
 {
-    public bool GetAmmoDebug;
-
-    private void Update()
-    {
-        if (GetAmmoDebug) { GetAmmoDebug = false;GrabAmmo(); }
-    }
+    [SerializeField] AmmoBagObj currentAmmoBag;
+    [SerializeField] AmmoBagObj savedAmmoBag;
 
     public static GetAmmo Instance;
     private void Start() {  Instance = this; }
 
     public WeaponClass WeaponClass;
+
+
 
 
     public void GrabAmmo()
@@ -24,5 +22,14 @@ public class GetAmmo : MonoBehaviour
         //link it to the hand that the player grabbed it with
 
         //other bits
+    }
+
+    public void OnSceneReLoad()
+    {
+        currentAmmoBag = savedAmmoBag;
+    }
+    public void NewSceenLoad()
+    {
+        savedAmmoBag = currentAmmoBag;
     }
 }

@@ -8,21 +8,15 @@ public class TPToBossUI : MonoBehaviour
     [SerializeField] TMP_Text timerText;
     [SerializeField] float timer = 10;
     [SerializeField] Transform playerCam;
-    Quaternion ogRotation;
 
     [SerializeField] string uiText;
     [SerializeField] string nextScene;
 
 
-    private void Start()
-    {
-        ogRotation = transform.rotation;
-    }
-
     private void Update()
     {
         // make sure ui is always facing player
-        if (playerCam != null) transform.LookAt(playerCam); //transform.rotation = playerCam.rotation * ogRotation;
+        if (playerCam != null) transform.LookAt(playerCam); 
 
         // display timer text and change scene
         timer -= Time.deltaTime;

@@ -34,7 +34,7 @@ public class PatrolAttackState : EnemyAttackSOBase
             }
             else
             {
-                enemyBase.pooler.SpawnFromPool("droneProjectiles", enemyBase.shootPoint2.position, enemyBase.shootPoint1.rotation);
+                enemyBase.pooler.SpawnFromPool("droneProjectiles", enemyBase.shootPoint2.position, enemyBase.shootPoint2.rotation);
                 useGun1 = true;
             }
             attackTimer = 0;

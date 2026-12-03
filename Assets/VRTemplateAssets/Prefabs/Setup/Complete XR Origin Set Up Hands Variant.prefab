@@ -1316,6 +1316,10 @@ PrefabInstance:
       propertyPath: m_AimTargetObject
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 4501469102422427005, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+      propertyPath: playerCam
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4730170085512904418, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -1352,6 +1356,14 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6196220772200185327, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+      propertyPath: m_text
+      value: 'HP: 20/20'
+      objectReference: {fileID: 0}
+    - target: {fileID: 6239890905643025668, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+      propertyPath: healthUI
+      value: 
+      objectReference: {fileID: 3531551490792506932}
     - target: {fileID: 6462213181785433346, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
       propertyPath: m_FacingThreshold
       value: 0.25
@@ -1728,6 +1740,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16809ed3baa3d2341b75ec4c0aa874d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &3531551490792506932 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6196220772200185327, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+  m_PrefabInstance: {fileID: 7277802326999645147}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!4 &4569302273000564787 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6599636702913254376, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}

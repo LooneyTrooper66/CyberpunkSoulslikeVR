@@ -839,6 +839,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ4_2
@@ -859,10 +863,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 4
@@ -1003,10 +1011,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1999386848}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 502071091}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &34964710 stripped
 Transform:
@@ -2290,6 +2306,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ5_1
@@ -2310,10 +2330,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 10
@@ -2470,10 +2494,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 282934925}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 798338960}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &79366364 stripped
 Transform:
@@ -2891,6 +2923,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ6_2
@@ -2911,10 +2947,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.5
@@ -3051,10 +3091,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 802592302}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 682593292}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &86692988 stripped
 Transform:
@@ -3080,6 +3128,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ3_2
@@ -3100,10 +3152,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 9.8
@@ -3232,10 +3288,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 147568191}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1087058684}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &87326282 stripped
 Transform:
@@ -6384,6 +6448,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2118652610368595347, guid: ee320aa63aada0e44b3c3a900180121b, type: 3}
   m_PrefabInstance: {fileID: 147129799}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &147568189 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 87326281}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &147568191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 147568189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &149499166
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6462,6 +6544,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6028482159235166886, guid: 7961d5d64350968438e53e5349630794, type: 3}
   m_PrefabInstance: {fileID: 149499166}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &150210272 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 977253458}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &150210274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 150210272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &151712480
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7818,6 +7918,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ1_1
@@ -7834,10 +7938,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.5
@@ -7970,10 +8078,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2089825304}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 857942885}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &184157698 stripped
 Transform:
@@ -8683,6 +8799,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6940161405302914054, guid: 8dd0dd541acaff5418f32652ee44b2e7, type: 3}
   m_PrefabInstance: {fileID: 201226331}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &208176138 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1494571104}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &208176140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208176138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &209764924
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11306,6 +11440,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6892881947420594013, guid: e3cdcd01b3ecc3b4da788a3ff03a9e28, type: 3}
   m_PrefabInstance: {fileID: 262647988}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &264596456 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 418782315}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &264596458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 264596456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &264895124
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11740,6 +11892,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2773396093686963613, guid: 98a5ce09bba2bca4e9adcbe57725b515, type: 3}
   m_PrefabInstance: {fileID: 271823953}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &271858342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1130475834}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &271858344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 271858342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &272602598
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12046,6 +12216,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 281354321}
   m_Mesh: {fileID: 4289471867116357448, guid: e34f5712b06e2b946b4f8f48b4cde049, type: 3}
+--- !u!1 &282934923 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 79366363}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &282934925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282934923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &282986120 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8246547302835722406, guid: 7961d5d64350968438e53e5349630794, type: 3}
@@ -13237,6 +13425,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.6, y: 1.5, z: 4.5}
   m_Center: {x: 0, y: 0.75, z: -0.15}
+--- !u!1 &308219580 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1130475834}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &308219582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 308219580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &314784064
 GameObject:
   m_ObjectHideFlags: 0
@@ -14063,6 +14269,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ7_4
@@ -14083,10 +14293,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.8
@@ -14235,10 +14449,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1350106373}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 377460110}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &334091972 stripped
 Transform:
@@ -16309,6 +16531,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ2_2
@@ -16329,10 +16555,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 6
@@ -16465,10 +16695,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1732721886}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 702919754}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &371974679 stripped
 Transform:
@@ -16714,6 +16952,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6892881947420594013, guid: e3cdcd01b3ecc3b4da788a3ff03a9e28, type: 3}
   m_PrefabInstance: {fileID: 377425865}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &377460108 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 334091971}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &377460110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377460108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &377720973
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17064,6 +17320,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 15.0000305, y: 6.5000315, z: 14.0000305}
   m_Center: {x: 0.5, y: 2.2500005, z: -1.0000145}
+--- !u!1 &383700223 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1815674438}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &383700225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383700223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &385449181 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5383792035519491412, guid: adce9d3aecc806e4291b160d931e27a8, type: 3}
@@ -18297,6 +18571,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ6_3
@@ -18317,10 +18595,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.5
@@ -18461,10 +18743,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2038978347}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 611606852}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &418452996 stripped
 Transform:
@@ -18490,6 +18780,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ7_2
@@ -18510,10 +18804,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.8
@@ -18662,10 +18960,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 264596458}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1561787355}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &418782316 stripped
 Transform:
@@ -19278,6 +19584,24 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 801252945}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &438715110 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1235120372}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &438715112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 438715110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &440631726
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21572,6 +21896,24 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &502071089 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 34964709}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &502071091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 502071089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &505640932
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21722,6 +22064,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5071669404197336483, guid: f32221640a64f4e469c3209b74f1792d, type: 3}
   m_PrefabInstance: {fileID: 506479918}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &507137020 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1202770107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &507137022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 507137020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &507598500 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
@@ -25888,6 +26248,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ7_1
@@ -25908,10 +26272,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.8
@@ -26064,10 +26432,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1184681373}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 750662632}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &574355760 stripped
 Transform:
@@ -28132,6 +28508,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6744948774040422585, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 606009925}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &607672152 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6309208045637782126, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1524877220}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &608219101
 GameObject:
   m_ObjectHideFlags: 0
@@ -28420,6 +28801,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2118652610368595347, guid: ee320aa63aada0e44b3c3a900180121b, type: 3}
   m_PrefabInstance: {fileID: 610777213}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &611606850 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 418452995}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &611606852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 611606850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &613111904
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30586,6 +30985,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6028482159235166886, guid: 7961d5d64350968438e53e5349630794, type: 3}
   m_PrefabInstance: {fileID: 661627019}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &662231640 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 570893567211687671, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1524877220}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &665367290 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2761373958695792004, guid: 8dd0dd541acaff5418f32652ee44b2e7, type: 3}
@@ -30813,7 +31217,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 671347780}
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: -0}
   m_LocalScale: {x: 0.0150000015, y: 0.0150000015, z: 0.015}
   m_ConstrainProportionsScale: 1
@@ -31621,6 +32025,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6744948774040422585, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 681959140}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &682593290 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 86692987}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &682593292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682593290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &684033280
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32594,6 +33016,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7245682323534039014, guid: 1539a5461c562d640b97b26fbd7bf9f9, type: 3}
   m_PrefabInstance: {fileID: 701326045}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &702919752 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 371974678}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &702919754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 702919752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &706578424
 GameObject:
   m_ObjectHideFlags: 0
@@ -34420,6 +34860,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1834316854}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &750662630 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 574355759}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &750662632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750662630}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &752378402
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36665,6 +37123,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6892881947420594013, guid: e3cdcd01b3ecc3b4da788a3ff03a9e28, type: 3}
   m_PrefabInstance: {fileID: 797813852}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &798338958 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 79366363}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &798338960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 798338958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &799321131 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
@@ -36971,6 +37447,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6.0000124, y: 3.6, z: 1.4000115}
   m_Center: {x: 0, y: 1.3, z: 0}
+--- !u!1 &802592300 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 86692987}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &802592302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802592300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &802893641 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
@@ -37317,6 +37811,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ2_1
@@ -37337,10 +37835,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 6
@@ -37473,10 +37975,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1338123174}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1258391930}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &818610349 stripped
 Transform:
@@ -39409,6 +39919,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4324609992807621185, guid: 9cb608fc088a3e04c9859f2b2cce5cef, type: 3}
   m_PrefabInstance: {fileID: 857125468}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &857942883 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 184157697}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &857942885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 857942883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &858757621
 GameObject:
   m_ObjectHideFlags: 0
@@ -41662,6 +42190,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6.000011, y: 3.6, z: 1.4000113}
   m_Center: {x: 0, y: 1.3, z: 0}
+--- !u!1 &911317200 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1202770107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &911317202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 911317200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &912527990
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44480,6 +45026,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ6_1
@@ -44500,10 +45050,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.5
@@ -44644,10 +45198,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1559172138}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 150210274}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &977253459 stripped
 Transform:
@@ -49643,6 +50205,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6744948774040422585, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 1086212594}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1087058682 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 87326281}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1087058684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1087058682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &1088211991
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -51888,6 +52468,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ4_3
@@ -51908,10 +52492,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 4
@@ -52048,10 +52636,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 271858344}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 308219582}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1130475835 stripped
 Transform:
@@ -54657,6 +55253,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8164523353831656320, guid: 7b26d246ced93914e80d1cdf3d152a53, type: 3}
   m_PrefabInstance: {fileID: 1184595480}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1184681371 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 574355759}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1184681373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1184681371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1189420830
 GameObject:
   m_ObjectHideFlags: 0
@@ -55422,6 +56036,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ5_3
@@ -55442,10 +56060,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 10
@@ -55586,10 +56208,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 507137022}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 911317202}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1202770108 stripped
 Transform:
@@ -57626,6 +58256,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ7_3
@@ -57646,10 +58280,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.8
@@ -57794,10 +58432,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 438715112}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2014663307}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1235120373 stripped
 Transform:
@@ -59102,6 +59748,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6028482159235166886, guid: 7961d5d64350968438e53e5349630794, type: 3}
   m_PrefabInstance: {fileID: 1257773921}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1258391928 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 818610348}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1258391930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1258391928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1261142203 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
@@ -59553,6 +60217,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ3_1
@@ -59573,10 +60241,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 9.8
@@ -59709,10 +60381,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1717803191}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2141600091}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1267918773 stripped
 Transform:
@@ -63068,6 +63748,24 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &1338123172 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 818610348}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1338123174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1338123172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1338763955
 GameObject:
   m_ObjectHideFlags: 0
@@ -63275,6 +63973,24 @@ Transform:
   - {fileID: 1734393171}
   m_Father: {fileID: 729042507971781738}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1350106371 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 334091971}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1350106373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1350106371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &1350544698
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63916,6 +64632,24 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 2054847010}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1364448740 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1815674438}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1364448742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364448740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1367330320 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8246547302835722406, guid: 7961d5d64350968438e53e5349630794, type: 3}
@@ -68329,6 +69063,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ5_2
@@ -68349,10 +69087,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 10
@@ -68493,10 +69235,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1531334755}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1642840982}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1466009409 stripped
 Transform:
@@ -69414,6 +70164,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ4_1
@@ -69434,10 +70188,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 4
@@ -69578,10 +70336,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1980229571}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 208176140}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1494571105 stripped
 Transform:
@@ -70764,10 +71530,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1717900596440138510, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-      propertyPath: m_FacingThreshold
-      value: 0.25
-      objectReference: {fileID: 0}
     - target: {fileID: 1744162870494390764, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -70851,14 +71613,6 @@ PrefabInstance:
     - target: {fileID: 1744162871421723749, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4071587417533487866, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-      propertyPath: m_FacingThreshold
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4418477699077103321, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-      propertyPath: m_FacingThreshold
-      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_AnchorMax.y
@@ -70944,6 +71698,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -23
       objectReference: {fileID: 0}
+    - target: {fileID: 6523355091273662118, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: playerCam
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_Name
       value: XR Origin Hands (XR Rig)
@@ -70989,8 +71747,7 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 7917674757885691580, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
@@ -71122,6 +71879,24 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &1531334753 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1466009408}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1531334755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531334753}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1533416691
 GameObject:
   m_ObjectHideFlags: 0
@@ -72363,6 +73138,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1784447489}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1559172136 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 977253458}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1559172138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1559172136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1560503914
 GameObject:
   m_ObjectHideFlags: 0
@@ -72459,6 +73252,24 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6255798403621622275, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 1865742220}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1561787353 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 418782315}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1561787355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561787353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &1564521923
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -76082,6 +76893,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6.000011, y: 3.6, z: 1.4000113}
   m_Center: {x: 0, y: 1.3, z: 0}
+--- !u!1 &1642840980 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1466009408}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1642840982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1642840980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &1648121075
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79738,6 +80567,24 @@ MonoBehaviour:
   m_Teleporting:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1717803189 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1267918772}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1717803191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1717803189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1722710631
 GameObject:
   m_ObjectHideFlags: 0
@@ -80126,6 +80973,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6028482159235166886, guid: 7961d5d64350968438e53e5349630794, type: 3}
   m_PrefabInstance: {fileID: 1731926736}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1732721884 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 371974678}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1732721886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732721884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1732935944 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3408080895861385670, guid: 18def28a0ae3af04b92baf54be5868be, type: 3}
@@ -83870,6 +84735,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1022456815}
     m_Modifications:
+    - target: {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 1490020383269694506, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: m_Name
       value: StreetDroneZ1_2
@@ -83890,10 +84759,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      propertyPath: playerModel
+      value: 
+      objectReference: {fileID: 607672152}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 662231640}
     - target: {fileID: 5583164027678287535, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
       propertyPath: thisHeight
       value: 8.5
@@ -84022,10 +84895,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5253407706999286409, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+    - {fileID: 329397277510812499, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 383700225}
+    - targetCorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1364448742}
   m_SourcePrefab: {fileID: 100100000, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
 --- !u!4 &1815674439 stripped
 Transform:
@@ -92149,6 +93030,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6028482159235166886, guid: 7961d5d64350968438e53e5349630794, type: 3}
   m_PrefabInstance: {fileID: 1978526722}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1980229569 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1494571104}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1980229571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1980229569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &1980435007 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4711277591714087341, guid: bb2fbe10985b8584aae4b5849c7a5ee1, type: 3}
@@ -92790,6 +93689,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6744948774040422585, guid: f0fa6751ecba8a44b87f542ef29ff46f, type: 3}
   m_PrefabInstance: {fileID: 1999348085}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1999386846 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 34964709}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1999386848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999386846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &2001802777
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -93643,6 +94560,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6892881947420594013, guid: e3cdcd01b3ecc3b4da788a3ff03a9e28, type: 3}
   m_PrefabInstance: {fileID: 2014418180}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2014663305 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1235120372}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2014663307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014663305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &2014993179
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -94320,6 +95255,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6.000011, y: 3.6, z: 1.4000113}
   m_Center: {x: 0, y: 1.3, z: 0.0000076293945}
+--- !u!1 &2038978345 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 418452995}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2038978347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2038978345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &2041655286
 GameObject:
   m_ObjectHideFlags: 0
@@ -95327,13 +96280,13 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2076113766}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 671347781}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
@@ -96073,6 +97026,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2089436168}
   m_Mesh: {fileID: -8288541532739348146, guid: e34f5712b06e2b946b4f8f48b4cde049, type: 3}
+--- !u!1 &2089825302 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6558714579880970851, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 184157697}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2089825304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089825302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1 &2090603600
 GameObject:
   m_ObjectHideFlags: 0
@@ -98366,6 +99337,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6892881947420594013, guid: e3cdcd01b3ecc3b4da788a3ff03a9e28, type: 3}
   m_PrefabInstance: {fileID: 2141588239}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2141600089 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3154170751961625247, guid: bb90bdf6c4af5f7468968e53170f2859, type: 3}
+  m_PrefabInstance: {fileID: 1267918772}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2141600091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141600089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6345a2fc2aca1b408a11734e98a47e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootpointLookAt
+  player: {fileID: 607672152}
 --- !u!1001 &2141991056
 PrefabInstance:
   m_ObjectHideFlags: 0

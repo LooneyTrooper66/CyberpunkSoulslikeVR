@@ -3,6 +3,7 @@ using UnityEngine;
 public class Magazine : MonoBehaviour
 {
     [Header("base")]
+    public int ammoIndex;
     public WeaponClass loadedWeapon; //the weapon this mag is loaded into
     public GameObject bulletObj;
     public uint ammo;
@@ -75,6 +76,13 @@ public class Magazine : MonoBehaviour
                 loadedWeapon.Reload(this);
                 GetComponent<Rigidbody>().isKinematic = true;
                 return;
+            }
+            else if (hit.collider != null && hit.collider.GetComponent<GetAmmo>() != null)
+            {
+                //store the ammo in the ammo bag
+                Debug.Log("add ammo");
+                hit.collider.GetComponent<GetAmmo>().AddMag(this);
+
             }
             else { transform.parent = null; Debug.Log("NOTHING FOUNDs"); }
         }

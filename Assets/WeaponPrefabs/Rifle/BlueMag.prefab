@@ -309,6 +309,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b40604bfabbf4e4ca1aafc5783632de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Magazine
+  ammoIndex: 1
   loadedWeapon: {fileID: 0}
   bulletObj: {fileID: 3292101536534837861, guid: 5ddb4b789a0f8ff4cad3b38856f638a0, type: 3}
   ammo: 45
@@ -316,7 +317,7 @@ MonoBehaviour:
   Type: 0
   magMask:
     serializedVersion: 2
-    m_Bits: 2
+    m_Bits: 3
 --- !u!1 &4981427821727235846
 GameObject:
   m_ObjectHideFlags: 0

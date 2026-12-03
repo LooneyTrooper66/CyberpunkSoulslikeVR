@@ -26,11 +26,13 @@ public class WeaponShotgun : WeaponClass
     public override void OnPickUp()
     {
         SnapPoint.enabled = true;
+        base.OnPickUp();
     }
     public override void OnDrop()
     {
         SnapPoint.enabled = false;
         SnapPoint.gameObject.GetComponent<SnapOpenShotgun>().ForceClose();
+        base.OnPickUp();
     }
 
     public override void Unload(Magazine magazine)

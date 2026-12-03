@@ -18,6 +18,7 @@ public class Menu : MonoBehaviour
     public LayerMask mask;
 
     public GameObject MenuObject;
+    Vector3 spawnPos;
     public XRBaseInteractor rightHand;
 
     public PlayerHealth playerHealth;
@@ -53,7 +54,8 @@ public class Menu : MonoBehaviour
         Debug.Log(hit.point);
 
 
-        MenuObject.transform.position = leftHand.position + (leftHand.transform.forward * distance);
+        spawnPos = leftHand.position + (leftHand.transform.forward * distance);
+        MenuObject.transform.position = spawnPos;
         /* if(hit.point == null)
          {
              //spawn it a fixed distance forward
@@ -80,7 +82,7 @@ public class Menu : MonoBehaviour
     {
         //no idea how to spawn a weapon in the players hands
         GameObject Spawned = Instantiate(Prefab);
-        Spawned.transform.position = MenuObject.transform.position;
+        Spawned.transform.position = spawnPos;
         CloseMenu();
 
         //Spawned.transform.position = this.transform.position;

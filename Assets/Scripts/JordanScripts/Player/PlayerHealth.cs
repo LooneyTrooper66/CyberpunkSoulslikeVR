@@ -16,7 +16,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         if (playerHealth <= 0) DeathLogic();
     }
 
-    void DeathLogic()
+    public void DeathLogic()
     {
         deadUI.SetActive(true);
     }

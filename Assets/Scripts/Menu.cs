@@ -20,6 +20,7 @@ public class Menu : MonoBehaviour
     public GameObject MenuObject;
     public XRBaseInteractor rightHand;
 
+    public PlayerHealth playerHealth;
 
     [Header("<color=blue>Menus  </color>")]
     [SerializeField] GameObject primaryMenu;
@@ -98,13 +99,14 @@ public class Menu : MonoBehaviour
         Application.Quit();
     }
 
-    public void LoadScene()
+    public void LoadScene(string SceneName)
     {
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(SceneName);
     }
     public void Respawn()
     {
         //RUN JORDANS CODE
+        playerHealth.DeathLogic();
     }
 
 }

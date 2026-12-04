@@ -41,10 +41,14 @@ public class Menu : MonoBehaviour
         //openMenu = InputSystem.actions.FindAction("ToggleMenu");
         //openMenu = lefthandInputsystem.FindActionMap("XRI Left Interaction").FindAction("ToggleMenu");
         //openMenu.performed += cxt => ToggleMenu();
+        actionRef.action.RemoveAllBindingOverrides();
         actionRef.action.Enable();
         actionRef.action.performed += ToggleMenu;
     }
-
+    public void OnDestroy()
+    {
+        actionRef.action.performed -= ToggleMenu;
+    }
 
     //script called when the menu is open
     public void ToggleMenu(InputAction.CallbackContext context)
@@ -52,8 +56,8 @@ public class Menu : MonoBehaviour
         //Debug.Log("Menu!");
         if (MenuState == true) { CloseMenu(); return; }
         MenuState = true;
-        RaycastHit hit;
-        Physics.Raycast(leftHand.position, leftHand.forward, out hit ,distance, mask, QueryTriggerInteraction.Ignore);
+        //RaycastHit hit;
+        //Physics.Raycast(leftHand.position, leftHand.forward, out hit ,distance, mask, QueryTriggerInteraction.Ignore);
 
         //Debug.Log(leftHand.position);
         //Debug.Log(leftHand.forward);

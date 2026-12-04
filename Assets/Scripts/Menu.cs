@@ -1,9 +1,10 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 using UnityEngine.XR.Interaction.Toolkit.Transformers;
-using UnityEngine.SceneManagement;
 
 public class Menu : MonoBehaviour
 {
@@ -26,8 +27,17 @@ public class Menu : MonoBehaviour
     [Header("<color=blue>Menus  </color>")]
     [SerializeField] GameObject primaryMenu;
     [SerializeField] GameObject SecondaryMenu;
+
+
+    [Header("AutoEquip")]
+    public GameObject lefthandobj;
+    public IXRSelectInteractor lefthand;
+    public XRInteractionManager manager;
+
     private void Awake()
     {
+
+        lefthand = lefthandobj.GetComponent<IXRSelectInteractor>();
         //openMenu = InputSystem.actions.FindAction("ToggleMenu");
         //openMenu = lefthandInputsystem.FindActionMap("XRI Left Interaction").FindAction("ToggleMenu");
         //openMenu.performed += cxt => ToggleMenu();
@@ -81,7 +91,10 @@ public class Menu : MonoBehaviour
     {
         //no idea how to spawn a weapon in the players hands
         GameObject Spawned = Instantiate(Prefab);
-        Spawned.transform.position = spawnPos;
+        Spawned.transform.position = lefthand.transform.position;
+        manager.SelectEnter(lefthand, Spawned.GetComponent<XRGrabInteractable>());
+
+        //Spawned.transform.position = spawnPos;
         CloseMenu();
 
         //Spawned.transform.position = this.transform.position;

@@ -10,8 +10,7 @@ public class LootCarLogic : MonoBehaviour
     public void OpenCar()
     {
         // change colliders to allow player to grab stuff from car
-        // open car door
-        // spawn guns/ammo
+        // open car door and spawn guns/ammo
         carClosed.SetActive(false);
         carOpen.SetActive(true);
     }

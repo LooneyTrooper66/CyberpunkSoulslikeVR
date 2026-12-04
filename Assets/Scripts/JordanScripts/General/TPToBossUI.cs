@@ -22,6 +22,11 @@ public class TPToBossUI : MonoBehaviour
         timer -= Time.deltaTime;
         timerText.text = uiText + timer.ToString("0.00");
 
-        if (timer <= 0) SceneManager.LoadScene(nextScene);
+        if (timer <= 0)
+        {
+            GetAmmo.Instance.NewSceenLoad();
+            SceneManager.LoadScene(nextScene);
+        
+        }
     }
 }

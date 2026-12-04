@@ -49,7 +49,10 @@ public class GetAmmo : MonoBehaviour
                 GameObject newMag = Instantiate(currentAmmoBag.inventory[i].Key);
                 newMag.GetComponent<Magazine>().ammo = currentAmmoBag.inventory[i].Value[0];
                 newMag.transform.position = lefthand.transform.position;
-                //manager.SelectEnter(lefthand, newMag.GetComponent<XRGrabInteractable>());
+
+                updateText();
+                //test
+                manager.SelectEnter(lefthand, newMag.GetComponent<XRGrabInteractable>());
 
                 //manager.SelectEnter(lefthand, newMag.GetComponent<XRGrabInteractable>());
 
@@ -90,6 +93,7 @@ public class GetAmmo : MonoBehaviour
                     Debug.Log("add to exisitng list");
                     currentAmmoBag.inventory[i].Value.Add(mag.ammo);
                     Destroy(mag.gameObject);
+                    updateText();
                     return;
                 }
 
@@ -101,6 +105,7 @@ public class GetAmmo : MonoBehaviour
         currentAmmoBag.inventory.Add(newKVP);
         //currentAmmoBag.inventory.Add(newKVP);
         //if it reaches this code that means the mag type isnt loaded
+        updateText();
         Destroy(mag.gameObject);
         //currentAmmoBag.Ammo.Add(mag.Type, mags );
 
@@ -137,10 +142,27 @@ public class GetAmmo : MonoBehaviour
 
     public void OnSceneReLoad()
     {
-        currentAmmoBag = savedAmmoBag;
+        List<KeyValuePair<GameObject, List<uint>>> newInventory = new();
+        currentAmmoBag = null;
+        foreach(KeyValuePair<GameObject,List<uint>> I in savedAmmoBag.inventory)
+        {
+            newInventory.Add(new KeyValuePair<GameObject, List<uint>>(I.Key, I.Value));
+        }
+
+        currentAmmoBag.inventory= newInventory;
+        updateText();
     }
     public void NewSceenLoad()
     {
-        savedAmmoBag = currentAmmoBag;
+        List<KeyValuePair<GameObject, List<uint>>> newInventory = new();
+        savedAmmoBag = null;
+        foreach (KeyValuePair<GameObject, List<uint>> I in currentAmmoBag.inventory)
+        {
+            newInventory.Add(new KeyValuePair<GameObject, List<uint>>(I.Key, I.Value));
+        }
+
+        savedAmmoBag.inventory = newInventory;
+
+        updateText();
     }
 }

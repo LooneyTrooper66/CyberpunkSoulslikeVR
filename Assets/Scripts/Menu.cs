@@ -34,6 +34,8 @@ public class Menu : MonoBehaviour
         actionRef.action.Enable();
         actionRef.action.performed += ToggleMenu;
 
+        GetAmmo.Instance.OnSceneReLoad();
+
     }
 
 
@@ -103,11 +105,14 @@ public class Menu : MonoBehaviour
 
     public void LoadScene(string SceneName)
     {
+        //save the ammo
+        GetAmmo.Instance.NewSceenLoad();
+
+
         SceneManager.LoadScene(SceneName);
     }
     public void Respawn()
     {
-        //RUN JORDANS CODE
         playerHealth.DeathLogic();
     }
 

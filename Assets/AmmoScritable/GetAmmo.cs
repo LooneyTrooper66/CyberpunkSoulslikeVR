@@ -143,7 +143,7 @@ public class GetAmmo : MonoBehaviour
     public void OnSceneReLoad()
     {
         List<KeyValuePair<GameObject, List<uint>>> newInventory = new();
-        currentAmmoBag = null;
+        currentAmmoBag.inventory = null;
         foreach(KeyValuePair<GameObject,List<uint>> I in savedAmmoBag.inventory)
         {
             newInventory.Add(new KeyValuePair<GameObject, List<uint>>(I.Key, I.Value));
@@ -155,7 +155,7 @@ public class GetAmmo : MonoBehaviour
     public void NewSceenLoad()
     {
         List<KeyValuePair<GameObject, List<uint>>> newInventory = new();
-        savedAmmoBag = null;
+        savedAmmoBag.inventory = null;
         foreach (KeyValuePair<GameObject, List<uint>> I in currentAmmoBag.inventory)
         {
             newInventory.Add(new KeyValuePair<GameObject, List<uint>>(I.Key, I.Value));

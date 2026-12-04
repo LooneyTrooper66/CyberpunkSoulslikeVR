@@ -52,8 +52,6 @@ public class GetAmmo : MonoBehaviour
                 GameObject newMag = Instantiate(currentAmmoBag.inventory[i].Key);
                 newMag.GetComponent<Magazine>().ammo = currentAmmoBag.inventory[i].Value[0];
                 newMag.transform.position = lefthand.transform.position;
-
-                updateText();
                 //test
                 manager.SelectEnter(lefthand, newMag.GetComponent<XRGrabInteractable>());
 
@@ -68,6 +66,7 @@ public class GetAmmo : MonoBehaviour
                     currentAmmoBag.inventory.RemoveAt(i);
                 }
 
+                updateText();
 
                 return;
             }

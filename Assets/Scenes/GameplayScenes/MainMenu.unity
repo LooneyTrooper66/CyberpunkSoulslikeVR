@@ -4274,6 +4274,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 884869339912054797, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1644703820982035308, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SelectActionTrigger
       value: 2
@@ -4362,6 +4366,14 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4060502156407745633, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329409026675640209, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -4446,10 +4458,26 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -23
       objectReference: {fileID: 0}
+    - target: {fileID: 6523355091273662118, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: nextScene
+      value: MainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 6889645771243826845, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: nextScene
+      value: MainMenu
+      objectReference: {fileID: 0}
     - target: {fileID: 6923799300255001808, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: lefthandobj
       value: 
       objectReference: {fileID: 1350872439}
+    - target: {fileID: 7063329972463001112, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8463701467543242885, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8629926924687228403, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_SelectActionTrigger
       value: 2
@@ -4517,6 +4545,11 @@ MonoBehaviour:
 --- !u!1 &1350872439 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8473892148367573194, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1350872437}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1350872440 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6508858168414370970, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
   m_PrefabInstance: {fileID: 1350872437}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1357788770
@@ -8598,6 +8631,10 @@ PrefabInstance:
       propertyPath: leftHand
       value: 
       objectReference: {fileID: 452016241}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: respawnUI
+      value: 
+      objectReference: {fileID: 1350872440}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: rightHand
       value: 

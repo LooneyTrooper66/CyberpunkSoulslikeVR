@@ -831,6 +831,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 55, y: 5, z: 55}
   m_Center: {x: 0, y: 2.5, z: 0}
+--- !u!1 &34385747 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6508858168414370970, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1524877220}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &34964709
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -76307,6 +76312,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2245177933655943495, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4526671440129188737, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -76391,9 +76400,13 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -23
       objectReference: {fileID: 0}
-    - target: {fileID: 6523355091273662118, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
-      propertyPath: playerCam
-      value: 
+    - target: {fileID: 6932379859505544605, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Color.g
+      value: 0.69411767
+      objectReference: {fileID: 0}
+    - target: {fileID: 6932379859505544605, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Color.r
+      value: 0.42352942
       objectReference: {fileID: 0}
     - target: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_Name
@@ -87181,6 +87194,10 @@ PrefabInstance:
       propertyPath: leftHand
       value: 
       objectReference: {fileID: 1524877223}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: respawnUI
+      value: 
+      objectReference: {fileID: 34385747}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: rightHand
       value: 

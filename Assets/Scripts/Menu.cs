@@ -21,7 +21,7 @@ public class Menu : MonoBehaviour
     Vector3 spawnPos;
     public XRBaseInteractor rightHand;
 
-    public PlayerHealth playerHealth;
+    public GameObject respawnUI;
 
     [Header("<color=blue>Menus  </color>")]
     [SerializeField] GameObject primaryMenu;
@@ -39,18 +39,18 @@ public class Menu : MonoBehaviour
     //script called when the menu is open
     public void ToggleMenu(InputAction.CallbackContext context)
     {
-        Debug.Log("Menu!");
+        //Debug.Log("Menu!");
         if (MenuState == true) { CloseMenu(); return; }
         MenuState = true;
         RaycastHit hit;
         Physics.Raycast(leftHand.position, leftHand.forward, out hit ,distance, mask, QueryTriggerInteraction.Ignore);
 
-        Debug.Log(leftHand.position);
-        Debug.Log(leftHand.forward);
+        //Debug.Log(leftHand.position);
+        //Debug.Log(leftHand.forward);
 
-        Debug.DrawRay(leftHand.position, leftHand.forward * distance, Color.aliceBlue,10);
+        //Debug.DrawRay(leftHand.position, leftHand.forward * distance, Color.aliceBlue,10);
 
-        Debug.Log(hit.point);
+        //Debug.Log(hit.point);
 
 
         spawnPos = leftHand.position + (leftHand.transform.forward * distance);
@@ -110,7 +110,7 @@ public class Menu : MonoBehaviour
     }
     public void Respawn()
     {
-        playerHealth.DeathLogic();
+        respawnUI.SetActive(true);
     }
 
 }

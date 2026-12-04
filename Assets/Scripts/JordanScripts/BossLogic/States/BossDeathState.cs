@@ -15,6 +15,10 @@ public class BossDeathState : BossState
 
     public override void AnimationTriggerEvent(BossBase.AnimationTriggers trigger)
     {
-        if (trigger == BossBase.AnimationTriggers.deathAnimEnded) bossBase.winUI.SetActive(true);
+        if (trigger == BossBase.AnimationTriggers.deathAnimEnded)
+        {
+            bossBase.gameObject.SetActive(false);
+            bossBase.winUI.SetActive(true);
+        }
     }
 }

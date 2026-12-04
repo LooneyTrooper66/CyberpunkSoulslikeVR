@@ -4517,6 +4517,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e409150a7976558419009a3f1f3ac8e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+--- !u!1 &1350872439 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6508858168414370970, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1350872437}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1357788770
 GameObject:
   m_ObjectHideFlags: 0
@@ -8605,6 +8610,10 @@ PrefabInstance:
       propertyPath: leftHand
       value: 
       objectReference: {fileID: 452016241}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: respawnUI
+      value: 
+      objectReference: {fileID: 1350872439}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: rightHand
       value: 

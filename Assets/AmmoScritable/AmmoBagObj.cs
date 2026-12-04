@@ -1,7 +1,5 @@
 using UnityEngine;
 using System.Collections.Generic;
-using System;
-using UnityEngine.UIElements;
 
 [CreateAssetMenu(fileName = "AmmoBagObj", menuName = "Scriptable Objects/AmmoBagObj")]
 public class AmmoBagObj : ScriptableObject

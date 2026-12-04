@@ -13248,7 +13248,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2565713f607f8c140ae9cb1944389cfd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBase
-  maxHealth: 400
+  maxHealth: 300
   currentHealth: 5
   animManager: {fileID: 7686268774500893584}
   player: {fileID: 1625131814}

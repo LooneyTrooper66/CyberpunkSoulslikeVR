@@ -266,6 +266,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: manager
+      value: 
+      objectReference: {fileID: 1753439976}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: leftHand
       value: 
       objectReference: {fileID: 2042269826}
@@ -277,6 +281,10 @@ PrefabInstance:
       propertyPath: rightHand
       value: 
       objectReference: {fileID: 1625131818}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: lefthandobj
+      value: 
+      objectReference: {fileID: 1789287870}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: playerHealth
       value: 
@@ -8699,6 +8707,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.016, y: 0.016, z: 0.005}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1753439976 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5088300860601333270, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1625131811}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83e4e6cca11330d4088d729ab4fc9d9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.XRInteractionManager
 --- !u!1 &1760127491
 GameObject:
   m_ObjectHideFlags: 0
@@ -9054,6 +9073,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.016, y: 0.016, z: 0.005}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1789287870 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1479944553216138837, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1625131811}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1792442236
 GameObject:
   m_ObjectHideFlags: 0

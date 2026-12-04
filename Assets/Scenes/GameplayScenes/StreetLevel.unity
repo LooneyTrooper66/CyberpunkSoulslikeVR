@@ -38519,6 +38519,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2402302551055208582, guid: a36c16a0315feb440a09acc1948222f8, type: 3}
   m_PrefabInstance: {fileID: 718735379}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &721139631 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1479944553216138837, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1524877220}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &724250695
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -76492,6 +76497,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8806329115733545878, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
   m_PrefabInstance: {fileID: 1524877220}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1524877225 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5088300860601333270, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+  m_PrefabInstance: {fileID: 1524877220}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83e4e6cca11330d4088d729ab4fc9d9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.XRInteractionManager
 --- !u!1001 &1527751699
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -87191,6 +87207,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: manager
+      value: 
+      objectReference: {fileID: 1524877225}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: leftHand
       value: 
       objectReference: {fileID: 1524877223}
@@ -87202,6 +87222,10 @@ PrefabInstance:
       propertyPath: rightHand
       value: 
       objectReference: {fileID: 1524877222}
+    - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
+      propertyPath: lefthandobj
+      value: 
+      objectReference: {fileID: 721139631}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: playerHealth
       value: 

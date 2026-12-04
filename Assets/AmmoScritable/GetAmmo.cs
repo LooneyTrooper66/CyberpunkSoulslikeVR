@@ -16,9 +16,12 @@ public class GetAmmo : MonoBehaviour
 
     public static GetAmmo Instance;
     private void Start() 
-    {  Instance = this;
-        lefthand = lefthandobj.GetComponent<IXRSelectInteractor>();
-        Debug.Log(lefthand);
+    {
+        Instance = null;
+        Instance = this;
+       lefthand = lefthandobj.GetComponent<IXRSelectInteractor>();
+        
+        OnSceneReLoad();
     }
 
     public WeaponClass WeaponClass;
@@ -139,7 +142,7 @@ public class GetAmmo : MonoBehaviour
     }
 
 
-
+    //load last checkpoint
     public void OnSceneReLoad()
     {
         List<KeyValuePair<GameObject, List<uint>>> newInventory = new();
@@ -149,9 +152,11 @@ public class GetAmmo : MonoBehaviour
             newInventory.Add(new KeyValuePair<GameObject, List<uint>>(I.Key, I.Value));
         }
 
-        currentAmmoBag.inventory= newInventory;
+        currentAmmoBag.inventory = newInventory;
         updateText();
     }
+
+    //checkpoint
     public void NewSceenLoad()
     {
         List<KeyValuePair<GameObject, List<uint>>> newInventory = new();

@@ -33,9 +33,6 @@ public class Menu : MonoBehaviour
         //openMenu.performed += cxt => ToggleMenu();
         actionRef.action.Enable();
         actionRef.action.performed += ToggleMenu;
-
-        GetAmmo.Instance.OnSceneReLoad();
-
     }
 
 

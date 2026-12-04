@@ -13,12 +13,7 @@ public class AmmoBagObj : ScriptableObject
 
 
     //key = prefab variant and value is a list of the ammo in each one
-    List<KeyValuePair<GameObject, List<uint>>> _inventory = new() { };
 
-    public List<KeyValuePair<GameObject, List<uint>>> inventory
-    { get { return _inventory;}set { _inventory = value; Length = _inventory.Count; } }
-    //store the prefab type then the magasine informationnn such as ammo and just the ammo
-
-    public int Length;
+    public List<KeyValuePair<GameObject, List<uint>>> inventory = new();
 
 }

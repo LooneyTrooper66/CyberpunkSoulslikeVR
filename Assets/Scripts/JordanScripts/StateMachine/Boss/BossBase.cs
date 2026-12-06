@@ -38,6 +38,7 @@ public class BossBase : MonoBehaviour, IDamageable
     public GameObject[] drones;
 
     [Header("UI")]
+    public bool isDead = false;
     public GameObject healthBar;
     public GameObject winUI;
 
@@ -58,6 +59,7 @@ public class BossBase : MonoBehaviour, IDamageable
         stateManager.Initialize(idleState);
 
         currentHealth = maxHealth;
+        isDead = false;
     }
 
     private void Update()

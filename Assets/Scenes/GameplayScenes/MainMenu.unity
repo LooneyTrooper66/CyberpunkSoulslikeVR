@@ -8624,7 +8624,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1317714916678253862, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1619860095924652732, guid: ead41f94b0e51e7439acdb0139dca103, type: 3}
       propertyPath: manager

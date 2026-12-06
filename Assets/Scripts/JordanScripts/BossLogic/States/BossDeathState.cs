@@ -9,6 +9,7 @@ public class BossDeathState : BossState
 
     public override void EnterLogic()
     {
+        bossBase.isDead = true;
         bossBase.healthBar.SetActive(false);
         bossBase.animManager.ChangeAnimation(AnimationManager.AnimationStates.Destroyed);
     }

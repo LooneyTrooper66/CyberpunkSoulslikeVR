@@ -7007,7 +7007,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: -10, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &1512036861
 BoxCollider:
@@ -10604,7 +10604,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 10, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2026094234
 MonoBehaviour:
@@ -11764,7 +11764,7 @@ Transform:
   - {fileID: 3538552815639509129}
   - {fileID: 7595267480686530083}
   m_Father: {fileID: 2914678676352007960}
-  m_LocalEulerAnglesHint: {x: 89.9802, y: -0.0000128736665, z: 0}
+  m_LocalEulerAnglesHint: {x: 89.98021, y: -0.000013660382, z: 0}
 --- !u!1 &1846738815840558492
 GameObject:
   m_ObjectHideFlags: 0
@@ -11801,7 +11801,7 @@ Transform:
   - {fileID: 2001747411748389269}
   - {fileID: 512853227}
   m_Father: {fileID: 8049441025678972858}
-  m_LocalEulerAnglesHint: {x: -0.00008998186, y: 89.99998, z: 89.99999}
+  m_LocalEulerAnglesHint: {x: -0.000090500005, y: 89.999985, z: 89.99999}
 --- !u!4 &2001747411748389269
 Transform:
   m_ObjectHideFlags: 0
@@ -11881,7 +11881,7 @@ Transform:
   - {fileID: 415547457009112543}
   - {fileID: 1986899345}
   m_Father: {fileID: 3538552815639509129}
-  m_LocalEulerAnglesHint: {x: 0.00008475215, y: -90.00002, z: -89.99999}
+  m_LocalEulerAnglesHint: {x: 0.000081962266, y: -90.00002, z: -89.99999}
 --- !u!33 &2485159407546733653
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -11905,7 +11905,7 @@ Transform:
   m_Children:
   - {fileID: 1718895462989705411}
   m_Father: {fileID: 7686268774500893581}
-  m_LocalEulerAnglesHint: {x: -89.98021, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: -89.98021, y: 0, z: 0}
 --- !u!1 &3004663690647324179
 GameObject:
   m_ObjectHideFlags: 0
@@ -12182,7 +12182,7 @@ Transform:
   m_Children:
   - {fileID: 2321626536776157727}
   m_Father: {fileID: 1718895462989705411}
-  m_LocalEulerAnglesHint: {x: 0.000024727799, y: 0.000012871406, z: -90.00001}
+  m_LocalEulerAnglesHint: {x: 0.000026637515, y: 0.000013658869, z: -90.00001}
 --- !u!4 &3569137603738731051
 Transform:
   m_ObjectHideFlags: 0
@@ -13248,7 +13248,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2565713f607f8c140ae9cb1944389cfd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBase
-  maxHealth: 300
+  maxHealth: 3
   currentHealth: 5
   animManager: {fileID: 7686268774500893584}
   player: {fileID: 1625131814}
@@ -13338,6 +13338,7 @@ MonoBehaviour:
   - {fileID: 455193953}
   - {fileID: 1080803236}
   - {fileID: 1516943327}
+  isDead: 0
   healthBar: {fileID: 585137580}
   winUI: {fileID: 1936475035}
 --- !u!135 &7686268774500893583
@@ -13499,7 +13500,7 @@ Transform:
   m_Children:
   - {fileID: 1979710347522095578}
   m_Father: {fileID: 1718895462989705411}
-  m_LocalEulerAnglesHint: {x: -0.000006454773, y: 0.000012871409, z: 90.00001}
+  m_LocalEulerAnglesHint: {x: -0.000004325713, y: 0.00001365887, z: 90.00001}
 --- !u!4 &8103606211807138407
 Transform:
   m_ObjectHideFlags: 0

@@ -21,7 +21,7 @@ public class BossState
 
     protected void ChangeToIdle()
     {
-        bossBase.stateManager.ChangeState(bossBase.idleState);
+        if (!bossBase.isDead) bossBase.stateManager.ChangeState(bossBase.idleState);
     }
     protected void UpdateAnimation(AnimationManager.AnimationStates state)
     {
